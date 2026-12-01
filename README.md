@@ -192,9 +192,9 @@ python src/main.py
 
 **Your Name**
 Feel free to connect and share feedback!
-- GitHub: [your-github-profile](https://github.com/psesaank)
-- LinkedIn: [your-linkedin-profile]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/sesaank-potharlanka-702306320/))
-- Email: sesaankpotharlanka866@gmail.com
+- GitHub: https://github.com/pavitrahosagouda-prog
+- LinkedIn: https://www.linkedin.com/in/pavitra-hosagouda-85984b352/
+- Email: pavitrahosagouda@gmail.com
 
 ---
 
